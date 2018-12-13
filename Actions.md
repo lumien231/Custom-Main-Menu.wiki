@@ -14,3 +14,5 @@ Language `{"type" : "openGui", "gui" : "language"}`
 Refresh `{"type" : "refresh"}`
 
 Quit `{"type" : "quit"}`
+
+Open Link `"type" : "openLink","link" : "https://example.org"}
