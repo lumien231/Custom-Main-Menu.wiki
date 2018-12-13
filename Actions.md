@@ -15,4 +15,4 @@ Refresh `{"type" : "refresh"}`
 
 Quit `{"type" : "quit"}`
 
-Open Link `"type" : "openLink","link" : "https://example.org"}
+Open Link `{"type" : "openLink","link" : "https://example.org"}`
