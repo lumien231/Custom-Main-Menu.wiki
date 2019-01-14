@@ -17,6 +17,6 @@ hoverText : the [Text](https://github.com/lumien231/Custom-Main-Menu/wiki/Text) 
 * hoverSound : (optional) a resource location that points towards the sound this button makes when hovered
 * tooltip : (optional) The Tooltip [Text](https://github.com/lumien231/Custom-Main-Menu/wiki/Text) that will be displayed when the user hovers over this button. 
 * action : (optional) what the button will do when its clicked, see [Actions](https://github.com/lumien231/Custom-Main-Menu/wiki/Actions) for more information.
-* wrappedButton : (optional) The Button ID, see [Wrapped Buttons](https://github.com/lumien231/Custom-Main-Menu/wiki/Wrapped_buttons) for more information.
+* wrappedButton : (optional) The Button ID, see [Wrapped Buttons](https://github.com/lumien231/Custom-Main-Menu/wiki/Wrapped-buttons) for more information.
 * alignment : (optional) see Alignment for information
 * textOffsetX/Y (optional): The Button text will be offset by this amount.
