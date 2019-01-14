@@ -1,4 +1,4 @@
-Generally all text that is visible on the gui (Labels, Buttons, Splash Text) can be defined using 3 different ways:
+### Generally all text that is visible on the gui (Labels, Buttons, Splash Text) can be defined using 3 different ways:
 1. Loaded from a resource: 
 
 `"splash-text": {
