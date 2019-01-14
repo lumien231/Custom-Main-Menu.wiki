@@ -8,5 +8,5 @@
 * height : height of the image
 * image : resource location for the actual image
 * hoverImage : resource location of the image when the user hovers over it
-* alignment : (optional) see Alignment for information
-* slideshow : (optional) see Slideshow
+* alignment : (optional) see [Alignment](https://github.com/lumien231/Custom-Main-Menu/wiki/Alignment) for information
+* slideshow : (optional) see [Slideshow](https://github.com/lumien231/Custom-Main-Menu/wiki/Slideshow)
