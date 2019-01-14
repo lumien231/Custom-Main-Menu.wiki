@@ -9,7 +9,7 @@ openLink:
 * link: The link that's supposed to open
 
 openGui:
-* gui: The gui that's supposed to open, click here for a list of the vanilla guis. This can also be a custom gui.
+* gui: The gui that's supposed to open, click [here](https://pastebin.com/dJzLgnSL) for a list of the vanilla guis. This can also be a custom gui.
  
 connectToServer:
 * ip: The ip of the server to connect to
