@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/JbwYbme.jpg)
-Images are, well images. They can be from a local folder or from the web.
+### Images are, well images. They can be from a local folder or from the web.
 
 ## Properties:
 * posX : x-coordinate of the image
