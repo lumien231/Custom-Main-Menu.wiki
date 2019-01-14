@@ -8,7 +8,7 @@ Buttons execute actions when pressed. They can open guis (custom ones as well) o
 * height : height of the button,
 * imageWidth : width of the button in the image (default: height),
 * imageHeight : height of the button in the image (default: width),
-* texture : (optional) a resource location that will be used as a custom texture for this button. The image has to contain a normal and a hover version of the button. T[This](https://imgur.com/jjyvjrd) is an example for a 200x20 button.
+* texture : (optional) a resource location that will be used as a custom texture for this button. The image has to contain a normal and a hover version of the button. [This](https://imgur.com/jjyvjrd) is an example for a 200x20 button.
 * text : the [Text](https://github.com/lumien231/Custom-Main-Menu/wiki/Text) that is displayed on the button (A language key or just normal text)
 hoverText : the [Text](https://github.com/lumien231/Custom-Main-Menu/wiki/Text) that is displayed on the button when the user hovers over it  (A language key or just normal text)
 * normalTextColor : (optional) a rgb color integer for the normal text color of the button
