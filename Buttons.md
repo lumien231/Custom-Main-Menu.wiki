@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/v4i8JR6.png)
-Buttons execute actions when pressed. They can open guis (custom ones as well) or for example connect to a server, open a link or load a specific world.
+### Buttons execute actions when pressed. They can open guis (custom ones as well) or for example connect to a server, open a link or load a specific world.
 
 ## Properties:
 * posX : x-coordinate of the button
