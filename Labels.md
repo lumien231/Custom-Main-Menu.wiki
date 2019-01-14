@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/TooeaQA.jpg)
-###Labels that can display a variety of text.
+### Labels that can display a variety of text.
 ## Properties:
 * posX: x-coordinate of the label
 * posY: y-coordinate of the label
