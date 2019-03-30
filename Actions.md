@@ -9,7 +9,10 @@ openLink:
 * link: The link that's supposed to open
 
 openGui:
-* gui: The gui that's supposed to open, click [here](https://pastebin.com/dJzLgnSL) for a list of the vanilla guis. This can also be a custom gui.
+* gui: The GUI (interface) that's supposed to open. This can be a custom GUI, or a Vanilla one. The following GUIs are available in Vanilla:
+  ```
+  mods, singleplayer, singleplayer.createworld, multiplayer, options, languages, options.ressourcepacks, options.snooper, options.sounds, options.video, options.controls, options.multiplayer
+  ```
  
 connectToServer:
 * ip: The ip of the server to connect to
