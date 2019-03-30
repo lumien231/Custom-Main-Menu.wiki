@@ -1,4 +1,4 @@
-### Actions are executed when a user clicks on a button or a text. There are various ones that can simply open guis, connect to servers or load a world.
+### Actions are executed when a user clicks on a button or a text. There are various ones that can simply open GUIs, connect to servers, or load a world.
 
 ## Properties: 
 * type: The type of action, valid values are: openLink, openGui, quit, refresh, connectToServer, loadWorld, openFolder
