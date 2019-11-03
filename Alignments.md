@@ -15,7 +15,7 @@ The following alignments are available by default:
 
 If none of the provided alignments are suitable, you can create a custom alignment as demonstrated in the example JSON below:
 
-```
+```json
 {
     "images":
     {
