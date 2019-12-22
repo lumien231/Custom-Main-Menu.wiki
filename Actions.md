@@ -9,11 +9,11 @@ openLink:
 * link: The link that's supposed to open
 
 openGui:
-* gui: The GUI (interface) that's supposed to open. This can be a custom GUI, or a Vanilla one. The following GUIs are available in Vanilla:
-  ```
-  mainmenu, mods, singleplayer, singleplayer.createworld, multiplayer, credits, languages, realms, custom.CUSTOM_GUI_NAME, options, options.ressourcepacks, options.skinsettings,  options.snooper, options.sounds, options.video, options.controls, options.multiplayer
-  ```
- 
+* gui: The GUI (interface) that's supposed to open. This can be a custom GUI (`custom.CUSTOM_GUI_NAME`), or a Vanilla one. The following GUIs are available in Vanilla:
+
+  `mainmenu`, `mods`, `singleplayer`, `singleplayer.createworld`, `multiplayer`, `credits`, `languages`, `realms`, `options`, `options.ressourcepacks`, `options.skinsettings`,  `options.snooper`, `options.sounds`, `options.video`, `options.controls`, `options.multiplayer`
+
+
 connectToServer:
 * ip: The ip of the server to connect to
  
