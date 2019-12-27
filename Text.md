@@ -54,7 +54,7 @@ The refresh interval for text is in ticks and has to be >= 60 (3 Seconds).
 |-------------|----------|---------|
 | #date# | Local date | Dec 22, 2019 |
 | #time# | Local time in HH:mm format | 14:09 |
-| #mcversion" | Minecraft version | 1.12.2 |
+| #mcversion# | Minecraft version | 1.12.2 |
 | #fmlversion# | Forge Mod Loader version | 8.0.99.99 |
 | #mcpversion# | Minecraft Coder Pack version | 9.42 |
 | #modsloaded# | Number of loaded mods | 231 |
