@@ -10,3 +10,7 @@
 * hoverImage : resource location of the image when the user hovers over it
 * alignment : (optional) see [Alignment](https://github.com/lumien231/Custom-Main-Menu/wiki/Alignment) for information
 * slideshow : (optional) see [Slideshow](https://github.com/lumien231/Custom-Main-Menu/wiki/Slideshow)
+
+## Important
+
+To use local images, you need the Resource Loader mod!!
