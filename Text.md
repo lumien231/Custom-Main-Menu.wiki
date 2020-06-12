@@ -21,7 +21,7 @@ Start the text with "file:" followed by the resource location of the file the te
   "alignment": "left_center"
 }`
 
-Start the text with "web:" followed by the URL the text i supposed to be loaded from.
+Start the text with "web:" followed by the URL the text is supposed to be loaded from.
 
 3. Static text:
 
