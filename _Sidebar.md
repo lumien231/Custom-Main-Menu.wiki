@@ -1,4 +1,4 @@
-## CMM Wiki Menu
+## ahoj
 * **[Home](home)**
 * **[Alignments](Alignments)**
 * **[Buttons](Buttons)**
